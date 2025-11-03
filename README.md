@@ -1,6 +1,6 @@
 # 👋 Hi, I’m Toufic Saleh  
 
-I’m a **Computer Science senior at Virginia Tech** with a passion for building **real-world solutions through software, AI, and cloud architecture**. My journey spans from creating lightweight web extensions that help students save hours, to developing **full-stack applications, CI/CD pipelines, forecasting dashboards, and scalable cloud systems**.  
+I’m a **Computer Science Graduate from Virginia Tech** with a passion for building **real-world solutions through software, AI, and cloud architecture**. My journey spans from creating lightweight web extensions that help students save hours, to developing **full-stack applications, CI/CD pipelines, forecasting dashboards, and scalable cloud systems**.  
 
 Alongside my personal work, I also **lead a small team of up to 5 developers/designers** on client projects. I handle **end-to-end coordination** — from requirements gathering to delivery — ensuring projects are shipped efficiently, professionally, and at scale.  
 
